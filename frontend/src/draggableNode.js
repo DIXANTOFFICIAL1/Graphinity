@@ -6,6 +6,7 @@ export const DraggableNode = ({ type, label }) => {
       event.dataTransfer.effectAllowed = 'move';
     };
 
+    
     return (
       <div
         className={`draggable-node ${type}`}
